@@ -1,8 +1,8 @@
-#개인위키
+# 개인위키
 그러함
 
 ## 개인위키 세팅하기
-###gollum + bitbucket
+### gollum + bitbucket
 깃헙은 private가 유료라서 private가 무료인 bitbucket도 괜찮음
 
 1. install ruby
