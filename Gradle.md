@@ -2,8 +2,8 @@
 프로젝트들의 공통코드만 따로 빼서 상위 프로젝트로 만들었다고 할때 로컬에 리포지토리를 잡고 업로드후, 이를 하위 프로젝트에서 디펜던시를 걸어줄수 있음.
 
 상위 프로젝트 gradle
-  ```groovy
-  uploadArchives {
+```gradle
+uploadArchives {
       repositories {
           mavenDeployer {
               repository(url: 'file://' + new File(System.getProperty('user.home'), 'LocalRepository').absolutePath)
@@ -28,7 +28,7 @@
 ```
 
 하위 프로젝트 gradle
-```groovy
+```gradle
 repositories {
     maven {url 'file://' + new File(System.getProperty('user.home'), 'LocalRepository').absolutePath}
 }
@@ -39,7 +39,7 @@ dependencies {
 <http://turhanoz.com/gradle-dependency-and-local-repository/>
   
 ### vertx fatjar 만들기
-```groovy
+```gradle
 task fatJar(type: Jar) {
     manifest {
         attributes 'Manifest-Version': version,
