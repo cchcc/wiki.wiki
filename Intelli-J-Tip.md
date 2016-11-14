@@ -14,4 +14,12 @@ pl/sql 이나 json 쓸때 편함
 
 ### Clipboard Buffer
 `shift + cmd + v`  
-![](https://realm.io/assets/img/news/kr/aw210-clip-board.png)
+![](https://realm.io/assets/img/news/kr/aw210-clip-board.png)  
+
+### 해당파일 ProjectView 에서 위치 보기
+`alt` + `F1` 이후 1 (Project View) 선택
+
+### 북마크
+`shift` + `control` + 숫자키 로 등록  
+`F3` 북마크 토글  
+`cmd` + `F3` 전체 북마크 보기
